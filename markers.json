@@ -1,72 +1,79 @@
 {
-  "version": 1,
-  "updated": "2026-12-04T12:00:00Z",
-  "markers": [
-    {
-      "id": "msk-shelter-1",
-      "type": "bomb_shelter",
-      "title": "Бомбоубежище под ТЭЦ",
-      "lat": 55.7601,
-      "lon": 37.6182,
-      "description": "Гермодверь, внутри сухо. Нужен фонарь.",
-      "photo": "https://picsum.photos/seed/urbex-shelter/1200/800",
-      "author": "your_nick",
-      "created": "2026-11-10"
-    },
-    {
-      "id": "msk-zhk-1",
-      "type": "residential",
-      "title": "ЖК «Северный парк»",
-      "lat": 55.764,
-      "lon": 37.593,
-      "description": "Выход на кровлю через технический этаж.",
-      "photo": "https://picsum.photos/seed/urbex-roof/1200/800",
-      "author": "your_nick",
-      "created": "2026-11-12"
-    },
-    {
-      "id": "msk-abandoned-1",
-      "type": "abandoned",
-      "title": "Заброшенный цех",
-      "lat": 55.736,
-      "lon": 37.672,
-      "description": "Пустое здание завода. Внутри темно и много битого стекла.",
-      "photo": "https://picsum.photos/seed/urbex-factory/1200/800",
-      "author": "your_nick",
-      "created": "2026-11-13"
-    },
-    {
-      "id": "msk-tower-1",
-      "type": "tower",
-      "title": "Вышка на холме",
-      "lat": 55.748,
-      "lon": 37.652,
-      "description": "Стальная вышка связи. Подъём по скобам, страховка обязательна.",
-      "photo": "https://picsum.photos/seed/urbex-tower/1200/800",
-      "author": "your_nick",
-      "created": "2026-11-14"
-    },
-    {
-      "id": "msk-shelter-2",
-      "type": "bomb_shelter",
-      "title": "Подвал под библиотекой",
-      "lat": 55.757,
-      "lon": 37.641,
-      "description": "Тихий подвал с фильтрами, вход со двора.",
-      "photo": "https://picsum.photos/seed/urbex-basement/1200/800",
-      "author": "your_nick",
-      "created": "2026-11-18"
-    },
-    {
-      "id": "msk-abandoned-2",
-      "type": "abandoned",
-      "title": "Дом с маяком",
-      "lat": 55.742,
-      "lon": 37.628,
-      "description": "Красивый двор и винтовая лестница, хорошая точка для фото.",
-      "photo": "https://picsum.photos/seed/urbex-house/1200/800",
-      "author": "your_nick",
-      "created": "2026-11-15"
-    }
-  ]
+    "updated": "2026-12-04T20:54:30Z",
+    "markers": [
+        {
+            "id": "msk-shelter-1",
+            "type": "bomb_shelter",
+            "title": "Бомбоубежище под ТЭЦ",
+            "lat": 55.7601,
+            "lon": 37.6182,
+            "description": "Гермодверь, внутри сухо. Нужен фонарь.",
+            "photo": "https://picsum.photos/seed/urbex-shelter/1200/800",
+            "author": "your_nick",
+            "created": "2026-11-10"
+        },
+        {
+            "id": "msk-zhk-1",
+            "type": "residential",
+            "title": "ЖК «Северный парк»",
+            "lat": 55.764,
+            "lon": 37.593,
+            "description": "Выход на кровлю через технический этаж.",
+            "photo": "https://picsum.photos/seed/urbex-roof/1200/800",
+            "author": "your_nick",
+            "created": "2026-11-12"
+        },
+        {
+            "id": "msk-abandoned-1",
+            "title": "Заброшенный цех",
+            "lat": 55.736,
+            "lon": 37.672,
+            "description": "Пустое здание завода. Внутри темно и много битого стекла.",
+            "photo": "https://picsum.photos/seed/urbex-factory/1200/800",
+            "author": "your_nick",
+            "created": "2026-11-13"
+        },
+        {
+            "id": "msk-tower-1",
+            "type": "tower",
+            "title": "Вышка на холме",
+            "lat": 55.748,
+            "lon": 37.652,
+            "description": "Стальная вышка связи. Подъём по скобам, страховка обязательна.",
+            "photo": "https://picsum.photos/seed/urbex-tower/1200/800",
+            "author": "your_nick",
+            "created": "2026-11-14"
+        },
+        {
+            "id": "msk-shelter-2",
+            "type": "bomb_shelter",
+            "title": "Подвал под библиотекой",
+            "lat": 55.757,
+            "lon": 37.641,
+            "description": "Тихий подвал с фильтрами, вход со двора.",
+            "photo": "https://picsum.photos/seed/urbex-basement/1200/800",
+            "author": "your_nick",
+            "created": "2026-11-18"
+        },
+        {
+            "id": "msk-abandoned-2",
+            "title": "Дом с маяком",
+            "lat": 55.742,
+            "lon": 37.628,
+            "description": "Красивый двор и винтовая лестница, хорошая точка для фото.",
+            "photo": "https://picsum.photos/seed/urbex-house/1200/800",
+            "author": "your_nick",
+            "created": "2026-11-15"
+        },
+        {
+            "id": "local-9b345e83-eec4-4f82-ab13-0bface6740bd",
+            "type": "residential",
+            "title": "9 Этажка",
+            "lat": 56.010637480691344,
+            "lon": 37.835623733320006,
+            "description": "Ничего интересного, охраны нет камер тоже, единственное что здесь из защиты это верёвочка :)",
+            "author": "local",
+            "created": "2026-12-04"
+        }
+    ]
 }
